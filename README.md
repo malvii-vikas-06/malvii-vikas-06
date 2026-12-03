@@ -3,7 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=malvii-vikas-06&label=Profile%20views&color=0e75b6&style=flat" alt="malvii-vikas-06" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=malvii-vikas-06" alt="malvii-vikas-06" /></a> </p>
 
 - 🔭 I’m currently working on **N/A**
 
