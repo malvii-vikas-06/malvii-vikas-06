@@ -1,0 +1,37 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="800" height="280"
+         viewBox="0 0 800 280">
+
+        <defs>
+            <linearGradient id="background"
+                            x1="0%" y1="0%"
+                            x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0D1117"/>
+                <stop offset="100%" stop-color="#102436"/>
+            </linearGradient>
+        </defs>
+
+        <rect x="1" y="1" width="798"
+              height="278" rx="15"
+              fill="url(#background)"
+              stroke="#30363D"/>
+
+        <g font-family="Arial, sans-serif">
+
+            <text x="25" y="35"
+                  font-size="23"
+                  font-weight="bold"
+                  fill="#22D3EE">
+                Most Used Programming Languages
+            </text>
+
+            <line x1="25" y1="48"
+                  x2="775" y2="48"
+                  stroke="#24516D"/>
+
+            <rect x="25" y="65" width="272.3266939906823" height="20" fill="#F1E05A"/><rect x="297.3266939906823" y="65" width="168.37902488647757" height="20" fill="#563D7C"/><rect x="465.7057188771599" y="65" width="167.33133809046413" height="20" fill="#E34C26"/><rect x="633.037056967624" y="65" width="110.66226337205873" height="20" fill="#B07219"/><rect x="743.6993203396828" y="65" width="29.32140856283541" height="20" fill="#3572A5"/><rect x="773.0207289025182" y="65" width="1.979271097481866" height="20" fill="#4F5D95"/><circle cx="30" cy="120" r="6" fill="#F1E05A"/><text x="45" y="125" fill="#C9D1D9" font-size="16">JavaScript: 36.3%</text><circle cx="420" cy="120" r="6" fill="#563D7C"/><text x="435" y="125" fill="#C9D1D9" font-size="16">CSS: 22.5%</text><circle cx="30" cy="150" r="6" fill="#E34C26"/><text x="45" y="155" fill="#C9D1D9" font-size="16">HTML: 22.3%</text><circle cx="420" cy="150" r="6" fill="#B07219"/><text x="435" y="155" fill="#C9D1D9" font-size="16">Java: 14.8%</text><circle cx="30" cy="180" r="6" fill="#3572A5"/><text x="45" y="185" fill="#C9D1D9" font-size="16">Python: 3.9%</text><circle cx="420" cy="180" r="6" fill="#4F5D95"/><text x="435" y="185" fill="#C9D1D9" font-size="16">PHP: 0.3%</text>
+
+        </g>
+    </svg>
+    
