@@ -1,0 +1,2 @@
+# Setup — no API edition
+Back up your existing README, then copy README.md and assets into your existing profile repository. Remove the previous package’s .github/workflows/profile.yml and scripts/update.py if you installed them; review other existing workflows separately. No API keys or workflows are needed. Update project descriptions and links manually. AI property and game repository links are not confirmed. SVG animation support depends on GitHub and browser settings.
