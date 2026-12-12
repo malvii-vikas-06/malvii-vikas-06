@@ -49,7 +49,7 @@
 
 <h3>👋 About Me</h3>
 
-<p>I'm Vikas Malviya, a TYBSc Computer Science undergraduate from India, focused on Software Testing, Quality Assurance, Java Development and practical AI-powered applications.</p>
+<p>I'm Vikas Malviya (GitHub: malvii-vikas-06), a TYBSc Computer Science undergraduate from India, focused on Software Testing, Quality Assurance, Java Development and practical AI-powered applications.</p>
 
 <p>I enjoy building software, identifying defects, solving real-world problems and improving application quality.</p>
 
