@@ -22,6 +22,9 @@
   <a href="https://github.com/malvii-vikas-06">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
+  <a href="https://www.linkedin.com/in/vikasmalviya-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Vikas Malviya">
+  </a>
   <a href="https://instagram.com/malvii._vikas">
     <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
@@ -377,6 +380,9 @@ graph LR
   </a>
   <a href="mailto:malviyavikas488@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/vikasmalviya-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Vikas Malviya">
   </a>
   <a href="https://instagram.com/malvii._vikas">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
